@@ -1,0 +1,7 @@
+{{ define "main" }}
+<div class="container">
+    {{ with .Site.GetPage "/about" }}
+        {{ .Content }}
+    {{ end }}
+</div>
+{{ end }}
